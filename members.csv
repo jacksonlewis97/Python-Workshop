@@ -1,0 +1,6 @@
+member_id,name,email,books_checked_out
+1001,Alice Nguyen,alice@email.com,2
+1002,Ben Torres,ben@email.com,0
+1003,Cora Washington,cora@email.com,1
+1004,David Kim,david@email.com,3
+1005,Ella Osei,ella@email.com,0
